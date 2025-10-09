@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "hostinggaz/public/index.php",
+      "use": "@vercel/php"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "hostinggaz/public/index.php"
+    }
+  ]
+  ,"outputDirectory": "hostinggaz/public"
+}
