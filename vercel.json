@@ -12,5 +12,8 @@
       "dest": "hostinggaz/public/index.php"
     }
   ]
-  ,"outputDirectory": "hostinggaz/public"
+  ,"outputDirectory": "public",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/index.php" }
+  ]
 }
