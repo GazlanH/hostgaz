@@ -113,31 +113,31 @@
         <div class="section">
             <h2 class="section-title">Tentang Saya</h2>
             <div class="content">
-                <p>Nama saya [Nama Anda]. Saya adalah seorang [profesi/pekerjaan] yang passionate dalam bidang [bidang yang diminati]. Saya senang belajar hal-hal baru dan terus berkembang dalam karir saya.</p>
+                <p>Nama saya Gazlan. Saya adalah seorang pelajar yang passionate dalam bidang teknologi. Saya senang belajar hal-hal baru dan terus berkembang dalam perjalanan saya.</p>
             </div>
         </div>
 
         <div class="section">
             <h2 class="section-title">Informasi Personal</h2>
             <ul class="info-list">
-                <li><span class="label">Nama Lengkap:</span> [Nama Lengkap Anda]</li>
-                <li><span class="label">Asal:</span> [Kota, Provinsi]</li>
-                <li><span class="label">Pendidikan:</span> [Pendidikan Terakhir]</li>
-                <li><span class="label">Email:</span> [email@example.com]</li>
+                <li><span class="label">Nama Lengkap:</span> Gazlan Hazieq El Akbar</li>
+                <li><span class="label">Asal:</span> Miami, United States of America</li>
+                <li><span class="label">Pendidikan:</span> Kelas XI SMK</li>
+                <li><span class="label">Email:</span> gazlanhazieqelakbar@gmail.com</li>
             </ul>
         </div>
 
         <div class="section">
             <h2 class="section-title">Keahlian</h2>
             <div class="content">
-                <p>Saya memiliki keahlian dalam berbagai bidang seperti [keahlian 1], [keahlian 2], dan [keahlian 3]. Saya juga terus mengembangkan kemampuan saya melalui berbagai proyek dan pengalaman.</p>
+                <p>Saya memiliki keahlian dalam berbagai bidang seperti Menggambar, Berbicara dengan berbagai bahasa, dan Keahlian dalam komputer. Saya juga terus mengembangkan kemampuan saya melalui berbagai proyek dan pengalaman.</p>
             </div>
         </div>
 
         <div class="section">
             <h2 class="section-title">Hobi & Minat</h2>
             <div class="content">
-                <p>Di waktu luang, saya senang [hobi 1], [hobi 2], dan [hobi 3]. Aktivitas ini membantu saya untuk tetap kreatif dan seimbang dalam kehidupan sehari-hari.</p>
+                <p>Di waktu luang, saya senang Bermain game, Mendengarkan musik, dan Menggambar. Aktivitas ini membantu saya untuk tetap kreatif dan seimbang dalam kehidupan sehari-hari.</p>
             </div>
         </div>
 
